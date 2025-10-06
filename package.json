@@ -20,7 +20,7 @@
   }
 }
 
-// README.md
+
 # User Management Service
 
 This is a User Management Service built with Node.js and MongoDB. It provides user registration, login, and authentication functionalities.
